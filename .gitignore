@@ -1,0 +1,21 @@
+﻿target/
+!.mvn/wrapper/maven-wrapper.jar
+.mvn/
+mvnw
+mvnw.cmd
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+uploads/
+*.log
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Docker local overrides
+compose.override.yaml
+docker-compose.override.yml
